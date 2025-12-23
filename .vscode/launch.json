@@ -1,0 +1,102 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Tugas3_LoginJavaFX",
+            "request": "launch",
+            "mainClass": "com.inventory.login.Tugas3_LoginJavaFX",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "com.inventory.hybridapp.main",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.inventory.dashnilai.Main",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.inventory.login.Main",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "Tugas2_CRUDMahasiswa",
+            "request": "launch",
+            "mainClass": "com.inventory.crudmahasiswa.Tugas2_CRUDMahasiswa",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "Tugas1_PresensiSwing",
+            "request": "launch",
+            "mainClass": "com.inventory.presensi.Tugas1_PresensiSwing",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "TransaksiSwing",
+            "request": "launch",
+            "mainClass": "com.inventory.kasir.TransaksiSwing",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "BiodataMahasiswaSwing",
+            "request": "launch",
+            "mainClass": "com.inventory.biodata.BiodataMahasiswaSwing",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "LoginSistem",
+            "request": "launch",
+            "mainClass": "com.inventory.loginssys.LoginSistem",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "SuhuSwing",
+            "request": "launch",
+            "mainClass": "com.inventory.konssuhu.SuhuSwing",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "launcher",
+            "request": "launch",
+            "mainClass": "com.inventory.kalkulator.launcher",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "launcher",
+            "request": "launch",
+            "mainClass": "com.inventory.konvsuhu.launcher",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "SuhuJavaFX",
+            "request": "launch",
+            "mainClass": "com.inventory.konvsuhu.SuhuJavaFX",
+            "projectName": "PBO_7fd9aa9f"
+        },
+        {
+            "type": "java",
+            "name": "Run Kalkulator",
+            "request": "launch",
+            "mainClass": "com.inventory.KalkulatorJavaFX",
+            "vmArgs": "--module-path lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}

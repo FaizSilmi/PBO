@@ -1,0 +1,11 @@
+{
+    "file": "_file",
+    "folder": "_folder",
+    "folderExpanded": "_folder_open",
+    "fileExtensions": {
+        ".fxml": "_xml",
+        ".java": "_java",
+        ".css": "_css",
+        ".properties": "_settings"
+    }
+}
